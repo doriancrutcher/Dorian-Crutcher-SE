@@ -38,9 +38,11 @@ export function Services() {
       description: "Building intelligent applications and AI agents that solve complex problems and enhance user experiences using modern AI tools and platforms",
       technologies: [
         "AI Agent Development",
+        "Claude & Claude Projects",
+        "Grok Bot",
         "Zapier & Relevance AI",
         "OpenAI API Integration",
-                  "AI Solutions"
+        "AI Solutions"
       ],
       level: "Advanced",
       popular: false
@@ -50,6 +52,7 @@ export function Services() {
       title: "Client Engagement & Technical Consulting",
       description: "Partnering with business, product, and engineering teams to design and deploy tailored technical solutions. I specialize in bridging customer requirements with product capabilities from SDK integrations to scalable architecture planning.",
       technologies: [
+        "Salesforce",
         "SDK Integration & Architecture",
         "Technical Discovery & Strategy Sessions",
         "Platform Integration Planning",

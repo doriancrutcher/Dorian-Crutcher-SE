@@ -49,9 +49,14 @@ export function About() {
       description: "Co-founded the first audiobook-book club app with friends. Built innovative features combining audio content with social reading experiences."
     },
     {
-      year: "2024 - Today",
+      year: "2024-2026",
       title: "STERIS – Technical Solutions Engineer (Medical Technology)",
-              description: "Worked with healthcare providers to deliver tailored technical solutions. Led on-site diagnostics, repairs, and preventive maintenance. Coordinated installation projects and ensured seamless integration, resulting in improved service delivery and team satisfaction."
+      description: "Worked with healthcare providers to deliver tailored technical solutions. Led on-site diagnostics, repairs, and preventive maintenance. Coordinated installation projects and ensured seamless integration, resulting in improved service delivery and team satisfaction."
+    },
+    {
+      year: "2026 - Today",
+      title: "Sentry – Solutions Engineer",
+      description: "Create tailored technical demos that support the pre-sales process when pitching to new customers. Represent Sentry at conferences with workshops and live demos, generating interest from prospects ranging from JPMorgan to Siemens. Feed field and customer insights back into the product to improve the experience of an observability platform used to reduce MTTR and MTTD."
     }
   ];
 
@@ -236,9 +241,9 @@ export function About() {
                         animate={{ opacity: 1, x: 0 }}
                         transition={{ duration: 0.6, delay: 1.4 + index * 0.1 }}
                       >
-                        <div className="flex flex-col items-center">
+                        <div className="flex flex-col items-center self-stretch">
                           <div className="w-3 h-3 bg-secondary rounded-full"></div>
-                          {index < timeline.length - 1 && <div className="w-px h-12 bg-secondary/30 mt-2"></div>}
+                          {index < timeline.length - 1 && <div className="w-px flex-1 bg-secondary/30 mt-2"></div>}
                         </div>
                         <div className="flex-grow">
                           <div className="flex items-center space-x-2 mb-1">
